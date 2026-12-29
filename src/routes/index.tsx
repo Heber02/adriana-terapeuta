@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { ArrowDown, ArrowUpRight, Brain, Camera, Heart, HeartHandshake, Sparkles, Sun, Flower2, Instagram, MessageCircle, Check, Quote } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import portrait from '@/assets/retrato.asset.json';
+import portrait from '@/assets/adriana-retrato.asset.json';
 
 const whatsapp = 'https://wa.me/5547984205652?text=' + encodeURIComponent('Oi, Adriana! Quero saber mais sobre o Bem Me Quero Mulher.');
 const description = 'Uma jornada de acolhimento, autoconhecimento e retratos com Adriana Amorim. Terapia Integrativa Emocional para mulheres, com atendimento online.';
@@ -57,9 +57,8 @@ function Home() {
         </div>
         <div className="hero-art">
           <span className="arch-outline" aria-hidden="true" />
-          <div className="hero-photo"><img src={portrait.url} alt="Retrato ilustrativo de uma mulher em um momento de acolhimento e serenidade" fetchPriority="high" /><div className="photo-shade" /><span className="photo-quote">Seu recomeço pode<br /><em>começar em você.</em></span></div>
+          <div className="hero-photo"><img src={portrait.url} alt="Adriana Amorim em retrato com roupa em tons de creme" width={768} height={1152} fetchPriority="high" /><div className="photo-shade" /><span className="photo-quote">Seu recomeço pode<br /><em>começar em você.</em></span></div>
           <Flower2 className="art-flower" size={128} strokeWidth={0.6} aria-hidden="true" />
-          <span className="photo-caption">IMAGEM ILUSTRATIVA · ESPAÇO PARA SUA FOTO</span>
           <div className="floating-note"><Sparkles size={23} strokeWidth={1} /><span>Reconheça sua essência.<br /><em>Celebre a sua história.</em></span></div>
         </div>
       </section>
@@ -89,7 +88,7 @@ function Home() {
       </div></section>
       <section className="benefits section-space wrap"><SectionLabel>CAMINHOS POSSÍVEIS</SectionLabel><h2 className="section-title">Nessa jornada, <em>você vai</em></h2><p className="section-intro">Encontrar espaço para cultivar novas possibilidades, um passo de cada vez.</p><div className="benefit-grid">{benefits.map(({ icon: Icon, title, text }, i) => <article className="benefit-card" key={title}><span className="benefit-number">0{i + 1}</span><Icon size={30} strokeWidth={1} /><h3>{title}</h3><p>{text}</p></article>)}</div><p className="gentle-note">Cada história é única. A jornada respeita seu processo, sem promessas de resultados garantidos.</p></section>
       <section className="about-section section-space" id="adriana"><div className="wrap about-grid">
-        <div className="about-photo-block"><div className="about-photo"><img src={portrait.url} alt="Imagem ilustrativa; espaço reservado para o retrato de Adriana Amorim" loading="lazy" /></div><span className="photo-caption">ESPAÇO PARA A FOTO DA ADRIANA · IMAGEM ILUSTRATIVA</span><div className="about-photo-label">Um olhar sensível.<br /><em>Um cuidado de mulher para mulher.</em></div></div>
+        <div className="about-photo-block"><div className="about-photo"><img src={portrait.url} alt="Retrato de Adriana Amorim, terapeuta integrativa emocional e fotógrafa" width={768} height={1152} loading="lazy" /></div><div className="about-photo-label">Um olhar sensível.<br /><em>Um cuidado de mulher para mulher.</em></div></div>
         <div className="about-copy"><div className="eyebrow">QUEM CAMINHA COM VOCÊ</div><h2 className="about-name">Adriana Amorim</h2><p className="about-role">Terapeuta Integrativa Emocional<br />Especialista em Mulheres · Fotógrafa</p><span className="location">Itajaí/SC · Atendimento online</span><Quote className="quote-icon" size={25} strokeWidth={1} /><blockquote>Eu ajudo mulheres que carregam o peso da infância, da culpa e do cansaço a se reencontrarem. Unindo Terapia Integrativa Emocional, neurociência e fé, para elas saírem da sobrevivência e voltarem a se sentir bem consigo. E no Bem-Me-Quero Mulher, também celebram esse renascimento através do retrato.</blockquote><div className="approach"><Flower2 size={23} strokeWidth={1} /><p>Um cuidado que une <strong>neurociência, acolhimento sistêmico e princípios cristãos</strong>, voltado à história de cada mulher.</p></div><a className="text-contact" href={whatsapp} target="_blank" rel="noopener noreferrer">Quero conversar com a Adriana <ArrowUpRight size={16} /></a></div>
       </div></section>
       <section className="faq-section section-space wrap" id="duvidas"><div className="faq-heading"><SectionLabel>COM CALMA, SEM DÚVIDAS</SectionLabel><h2 className="section-title">Talvez você queira <em>saber…</em></h2><p className="section-intro">Algumas respostas para acolher seus primeiros passos.</p></div><Accordion type="single" collapsible className="faq-list">{faqs.map(([question, answer], i) => <AccordionItem value={`faq-${i}`} key={question}><AccordionTrigger className="faq-trigger">{question}</AccordionTrigger><AccordionContent className="faq-answer">{answer}</AccordionContent></AccordionItem>)}</Accordion></section>
